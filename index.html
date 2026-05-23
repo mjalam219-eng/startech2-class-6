@@ -1,0 +1,195 @@
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Featured Category</title>
+
+  <!-- ICON -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+       box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#f3f4f6;
+      padding:40px 20px;
+    }
+
+    .featured-section{
+      max-width:1300px;
+      margin:auto;
+      text-align:center;
+    }
+
+    .featured-title{
+      font-size:34px;
+      font-weight:700;
+      margin-bottom:10px;
+      color:#111;
+    }
+
+    .featured-subtitle{
+      color:#555;
+      margin-bottom:40px;
+      font-size:18px;
+    }
+
+    .category-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+      gap:18px;
+    }
+
+    .category-card{
+      background:#fff;
+      border-radius:12px;
+      padding:30px 15px;
+      transition:0.3s ease;
+      cursor:pointer;
+      border:1px solid #eee;
+    }
+
+    .category-card:hover{
+      transform:translateY(-5px);
+      box-shadow:0 8px 25px rgba(0,0,0,0.08);
+    }
+
+    .category-card i{
+      font-size:42px;
+      color:#2b3445;
+      margin-bottom:18px;
+    }
+
+    .category-card h3{
+      font-size:18px;
+      color:#111;
+      font-weight:500;
+      line-height:1.5;
+    }
+
+    @media(max-width:768px){
+
+      .featured-title{
+        font-size:28px;
+      }
+
+      .featured-subtitle{
+        font-size:15px;
+      }
+
+      .category-grid{
+        grid-template-columns:repeat(2,1fr);
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <section class="featured-section">
+
+    <h1 class="featured-title">Featured Category</h1>
+    <p class="featured-subtitle">
+      Get Your Desired Product from Featured Category!
+    </p>
+
+    <div class="category-grid">
+
+      <div class="category-card">
+        <i class="fa-solid fa-snowflake"></i>
+        <h3>AC</h3>
+      </div>
+
+      <div class="category-card">
+        <i class="fa-solid fa-battery-full"></i>
+        <h3>Portable Power Station</h3>
+      </div>
+
+      <div class="category-card">
+        <i class="fa-solid fa-blender"></i>
+        <h3>Air Fryer</h3>
+      </div>
+
+      <div class="category-card">
+        <i class="fa-solid fa-helicopter"></i>
+        <h3>Drone</h3>
+      </div>
+
+      <div class="category-card">
+        <i class="fa-solid fa-video"></i>
+        <h3>Gimbal</h3>
+      </div>
+
+      <div class="category-card">
+        <i class="fa-solid fa-desktop"></i>
+        <h3>Table PC</h3>
+      </div>
+
+      <div class="category-card">
+        <i class="fa-solid fa-tv"></i>
+        <h3>TV</h3>
+      </div>
+
+      <div class="category-card">
+        <i class="fa-solid fa-door-closed"></i>
+        <h3>Fridge</h3>
+      </div>
+
+      <div class="category-card">
+        <i class="fa-solid fa-mobile-screen"></i>
+        <h3>Mobile Phone</h3>
+      </div>
+
+      <div class="category-card">
+        <i class="fa-solid fa-plug"></i>
+        <h3>Mobile Accessories</h3>
+      </div>
+
+      <div class="category-card">
+        <i class="fa-solid fa-hard-drive"></i>
+        <h3>Portable SSD</h3>
+      </div>
+
+      <div class="category-card">
+        <i class="fa-solid fa-camera"></i>
+        <h3>WiFi Camera</h3>
+      </div>
+
+      <div class="category-card">
+        <i class="fa-solid fa-scissors"></i>
+        <h3>Trimmer</h3>
+      </div>
+
+      <div class="category-card">
+        <i class="fa-solid fa-clock"></i>
+        <h3>Smart Watch</h3>
+      </div>
+
+      <div class="category-card">
+        <i class="fa-solid fa-headphones"></i>
+        <h3>Earbuds</h3>
+      </div>
+
+      <div class="category-card">
+        <i class="fa-solid fa-gamepad"></i>
+        <h3>Gaming Console</h3>
+      </div>
+
+    </div>
+
+  </section>
+
+</body>
+</html>
+</body>
+</html>
